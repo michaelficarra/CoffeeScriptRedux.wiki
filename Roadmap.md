@@ -21,6 +21,7 @@ work on.
 
 | description          |
 |:---------------------|
+| literate style       |
 | splicing (#53)       |
 | finish up cscodegen  |
 | comment preservation |
