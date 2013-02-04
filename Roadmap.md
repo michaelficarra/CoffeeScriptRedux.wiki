@@ -6,7 +6,7 @@ work on.
 
 | expected completion | description                                                                                     |
 |:--------------------|:------------------------------------------------------------------------------------------------|
-| Sun, 3 Feb          | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
+| ✓ Sun, 3 Feb        | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
 | Sun, 10 Feb         | rewrite binary expression parsing (#112)                                                        |
 | Sat, 16 Feb         | loosen indentation restrictions around member access and binary exprs on new lines              |
 | Sun, 17 Feb         | change CLI to allow generation of JS and source map in one operation (#148)                     |
