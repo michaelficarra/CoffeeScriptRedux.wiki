@@ -4,17 +4,24 @@ Warning: these dates are only estimates. They're also probably a little
 optimistic, as I'll likely get distracted by the other open source projects I
 work on.
 
+**update:** Dates pushed back a bit due to taking a break for
+[MLOC.js](http://mloc-js.com/). Also added some more goals to make sure 2.0 is
+really polished.
+
 | expected completion | description                                                                                     |
 |:--------------------|:------------------------------------------------------------------------------------------------|
 | ✓ Sun, 3 Feb        | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
-| ✓ Sun, 10 Feb       | rewrite binary expression parsing (#112)                                                        |
-| Sat, 16 Feb         | loosen indentation restrictions around member access and binary exprs on new lines              |
-| Sun, 17 Feb         | change CLI to allow generation of JS and source map in one operation (#148)                     |
-| Sun, 17 Feb         | stepped loops                                                                                   |
-| Wed, 20 Feb         | update syntastic (#56)                                                                          |
-| Sun, 3 Mar          | super                                                                                           |
-| Sun, 10 Mar         | bugs (#84, #117, #124, #136)                                                                    |
-| Sun, 17 Mar         | more tests                                                                                      |
+| ✓ Sun, 17 Feb       | rewrite binary expression parsing (#112)                                                        |
+| Wed, 20 Feb         | change CLI to allow generation of JS and source map in one operation (#148)                     |
+| Fri, 22 Feb         | extract CLI arg handling into its own module or package                                         |
+| Fri, 01 Mar         | loosen indentation restrictions around member access and binary exprs on new lines              |
+| Sun, 03 Mar         | stepped loops                                                                                   |
+| Wed, 06 Mar         | update syntastic (#56)                                                                          |
+| Fri, 15 Mar         | profile and improve performance using webkit inspector                                          |
+| Sun, 24 Mar         | super                                                                                           |
+| -                   | bugs (#84, #117, #124, #136)                                                                    |
+| -                   | clean up horrendous scope tracking code in compiler                                             |
+| -                   | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
 
 ## Post-2.0 Roadmap
