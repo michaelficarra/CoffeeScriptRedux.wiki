@@ -19,7 +19,7 @@ really polished.
 | Wed, 06 Mar         | update syntastic (#56)                                                                          |
 | Fri, 15 Mar         | profile and improve performance using webkit inspector                                          |
 | Sun, 24 Mar         | super                                                                                           |
-| -                   | bugs (#84, #117, #124, #136)                                                                    |
+| -                   | bugs (#65, #84, #117, #124, #136)                                                                    |
 | -                   | clean up horrendous scope tracking code in compiler                                             |
 | -                   | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
