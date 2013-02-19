@@ -28,6 +28,7 @@ really polished.
 
 | description          |
 |:---------------------|
+| CS in parser rules   |
 | literate style       |
 | splicing (#53)       |
 | finish up cscodegen  |
