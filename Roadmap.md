@@ -13,7 +13,7 @@ really polished.
 | ✓ Sun, 3 Feb        | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
 | ✓ Sun, 17 Feb       | rewrite binary expression parsing (#112)                                                        |
 | ✓ Wed, 20 Feb       | change CLI to allow generation of JS and source map in one operation (#148)                     |
-| Fri, 22 Feb         | extract CLI arg handling into its own module or package                                         |
+| ✓ Fri, 22 Feb       | extract CLI arg handling into its own module or package                                         |
 | Fri, 01 Mar         | loosen indentation restrictions around member access and binary exprs on new lines              |
 | Sun, 03 Mar         | stepped loops                                                                                   |
 | Wed, 06 Mar         | update syntastic (#56)                                                                          |
