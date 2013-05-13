@@ -8,20 +8,24 @@ work on.
 [MLOC.js](http://mloc-js.com/). Also added some more goals to make sure 2.0 is
 really polished.
 
+**update again:** Changed dates to time required to finish each feature, as I
+don't want to guarantee when I will work on it.
+
 | expected completion | description                                                                                     |
 |:--------------------|:------------------------------------------------------------------------------------------------|
-| ✓ Sun, 3 Feb        | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
-| ✓ Sun, 17 Feb       | rewrite binary expression parsing (#112)                                                        |
-| ✓ Wed, 20 Feb       | change CLI to allow generation of JS and source map in one operation (#148)                     |
-| ✓ Fri, 22 Feb       | extract CLI arg handling into its own module or package                                         |
-| Fri, 01 Mar         | loosen indentation restrictions around member access and binary exprs on new lines              |
-| Sun, 03 Mar         | stepped loops                                                                                   |
-| Wed, 06 Mar         | update syntastic (#56)                                                                          |
-| Fri, 15 Mar         | profile and improve performance using webkit inspector                                          |
-| Sun, 24 Mar         | super                                                                                           |
-| -                   | bugs (#65, #84, #117, #124, #136)                                                                    |
-| -                   | clean up horrendous scope tracking code in compiler                                             |
-| -                   | more tests                                                                                      |
+| ✓ 1 week            | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
+| ✓ 2 weeks           | rewrite binary expression parsing (#112)                                                        |
+| ✓ 3 days            | change CLI to allow generation of JS and source map in one operation (#148)                     |
+| ✓ 2 days            | extract CLI arg handling into its own module or package                                         |
+| ✓ 1 week            | loosen indentation restrictions around member access                                       |
+| 3 days              | binary exprs on new lines                                                                    |
+| 2 days              | stepped loops                                                                                   |
+| 3 days              | update syntastic (#56)                                                                          |
+| 2 weeks             | [profile and improve performance](http://stackoverflow.com/questions/1911015/how-to-debug-node-js-applications/16512303#16512303)    |
+| 2 weeks             | super                                                                                           |
+| 2 weeks             | bugs (#65, #84, #117, #124, #136)                                                                    |
+| 1 week              | clean up horrendous scope tracking code in compiler                                             |
+| 1 week              | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
 
 ## Post-2.0 Roadmap
