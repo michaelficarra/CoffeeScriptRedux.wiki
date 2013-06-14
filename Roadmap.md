@@ -23,7 +23,7 @@ don't want to guarantee when I will work on it.
 | 3 days              | update syntastic (#56)                                                                          |
 | 2 weeks             | [profile and improve performance](http://stackoverflow.com/questions/1911015/how-to-debug-node-js-applications/16512303#16512303)    |
 | 2 weeks             | super                                                                                           |
-| 2 weeks             | bugs (#65, #84, #117, #124, #136)                                                                    |
+| 2 weeks             | bugs (#65, #83, #84, #117, #124, #136)                                                                    |
 | 1 week              | clean up horrendous scope tracking code in compiler                                             |
 | 1 week              | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
