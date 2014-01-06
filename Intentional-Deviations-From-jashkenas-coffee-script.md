@@ -8,7 +8,7 @@ Here we go:
 
 * semicolon operator: Semicolons are semantic. See [the discussion in #208](https://github.com/michaelficarra/CoffeeScriptRedux/issues/208#issuecomment-18436278). They will still work at the end of most lines, but you should only use them as you would JavaScript's sequence (comma) operator. Using semicolons as line terminators has always been highly discouraged.
 
-* `@`-vars in parameter lists accessed using their local variable names, e.g. `(@a) -> a`. See [#1007](https://github.com/jashkenas/coffee-script/issues/1007).
+* `@`-vars in parameter lists can no longer be accessed using their local variable names, e.g. `(@a) -> a`. See [#1007](https://github.com/jashkenas/coffee-script/issues/1007).
 
 * assignment as right operand of higher-precedence infix operators: See [#43](https://github.com/michaelficarra/CoffeeScriptRedux/issues/43).
 
