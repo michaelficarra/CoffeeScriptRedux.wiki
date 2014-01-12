@@ -12,4 +12,4 @@ Here we go:
 
 * assignment as right operand of higher-precedence infix operators: See [#43](https://github.com/michaelficarra/CoffeeScriptRedux/issues/43).
 
-* a `try`-`finally` implies an empty `catch` just like `try` with no `catch` or `finally`. See [#197](https://github.com/michaelficarra/CoffeeScriptRedux/pull/197).
+* a `try`-`finally` where the `finally` block is empty implies an empty `catch` just like `try` with no `catch` or `finally`. See [#197](https://github.com/michaelficarra/CoffeeScriptRedux/pull/197).
