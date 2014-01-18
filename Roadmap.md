@@ -11,20 +11,21 @@ really polished.
 **update again:** Changed dates to time required to finish each feature, as I
 don't want to guarantee when I will work on it.
 
+
 | expected completion | description                                                                                     |
 |:--------------------|:------------------------------------------------------------------------------------------------|
-| ✓ 1 week            | fix whitespace trimming for interpolations by walking the concat tree and trimming string nodes |
-| ✓ 2 weeks           | rewrite binary expression parsing (#112)                                                        |
-| ✓ 3 days            | change CLI to allow generation of JS and source map in one operation (#148)                     |
-| ✓ 2 days            | extract CLI arg handling into its own module or package                                         |
-| ✓ 1 week            | loosen indentation restrictions around member access                                       |
-| 3 days              | binary exprs on new lines                                                                    |
+| 2 days              | extract optimiser                                                                               |
 | 2 days              | stepped loops                                                                                   |
 | 3 days              | update syntastic (#56)                                                                          |
+| 1 week              | clean up horrendous auto-declaration code in compiler                                           |
+| 1 week              | refactor src/compiler.coffee                                                                    |
+| 1 week              | upgrade to latest PEGjs                                                                         |
+| 1 week              | upgrade to latest mozilla/source-map                                                            |
+| 2 days              | update all dependencies to latest versions                                                      |
+| 3 days              | binary exprs on new lines                                                                       |
 | 2 weeks             | [profile and improve performance](http://stackoverflow.com/questions/1911015/how-to-debug-node-js-applications/16512303#16512303)    |
-| 2 weeks             | super                                                                                           |
-| 2 weeks             | bugs (#65, #83, #84, #117, #124, #136)                                                                    |
-| 1 week              | clean up horrendous scope tracking code in compiler                                             |
+| 1 week              | super                                                                                           |
+| 2 weeks             | bugs (#65, #83, #84, etc.)                                                                      |
 | 1 week              | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
 
