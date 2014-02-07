@@ -25,7 +25,7 @@ don't want to guarantee when I will work on it.
 | 3 days              | binary exprs on new lines                                                                       |
 | 2 weeks             | [profile and improve performance](http://stackoverflow.com/questions/1911015/how-to-debug-node-js-applications/16512303#16512303)    |
 | 1 week              | super                                                                                           |
-| 2 weeks             | bugs (#65, #83, #84, etc.)                                                                      |
+| 2 weeks             | bugs (#65, #83, etc.)                                                                      |
 | 1 week              | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
 
