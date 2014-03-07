@@ -58,6 +58,6 @@ don't want to guarantee when I will work on it.
 | Fri, 7 Sep          | Wed, 5 Sep      | use Mozilla’s source map generator to generate source maps                                    |
 | Fri, 14 Sep         | in progress     | expand the language and include all the features we initially left out                        |
 | N/A                 | in progress     | start using it to compile popular projects; see if they continue to pass their test suites    |
-| Fri, 21 Sep         | ...             | pass the current CS compiler's entire test suite                                              |
 | Tue, 18 Sep         | Mon, 17 Sep     | self-host                                                                                     |
+| Fri, 21 Sep         | ...             | pass the current CS compiler's entire test suite                                              |
 | Fri, 21 Sep         | ...             | documentation                                                                                 |
