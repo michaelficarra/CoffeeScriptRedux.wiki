@@ -25,12 +25,12 @@ _And now, on to the deviations!_
 
 ## Intentional Deviations
 
-* explicit `require.extensions` registration: In order to require `.coffee` files, you must [explicitly register](https://github.com/michaelficarra/CoffeeScriptRedux/commit/23a597e7d30d6b3c4360a5975ed544fc19cdad74) the CoffeeScript compiler instance with that extension. Simply call the module's `CoffeeScript.register` method or require `coffee-script-redux/register`. This corresponds to the planned change in [jashkenas/coffee-script#2323](https://github.com/jashkenas/coffee-script/issues/2323)<del>, but it is not implemented yet in jashkenas/coffee-script, so could easily trip people up</del>.
+* **explicit `require.extensions` registration:** In order to require `.coffee` files, you must [explicitly register](https://github.com/michaelficarra/CoffeeScriptRedux/commit/23a597e7d30d6b3c4360a5975ed544fc19cdad74) the CoffeeScript compiler instance with that extension. Simply call the module's `CoffeeScript.register` method or require `coffee-script-redux/register`. This corresponds to the <del>planned</del> change in [jashkenas/coffee-script#2323](https://github.com/jashkenas/coffee-script/issues/2323)<del>, but it is not implemented yet in jashkenas/coffee-script, so could easily trip people up</del>.
 
-* semicolon operator: Semicolons are semantic. See [the discussion in #208](https://github.com/michaelficarra/CoffeeScriptRedux/issues/208#issuecomment-18436278). They will still work at the end of most lines, but you should only use them as you would JavaScript's sequence (comma) operator. Using semicolons as line terminators has always been highly discouraged.
+* **semicolon operator:** Semicolons are semantic. See [the discussion in #208](https://github.com/michaelficarra/CoffeeScriptRedux/issues/208#issuecomment-18436278). They will still work at the end of most lines, but you should only use them as you would JavaScript’s sequence (comma) operator. Using semicolons as line terminators has always been highly discouraged.
 
-* `@`-vars in parameter lists can no longer be accessed using their local variable names, e.g. `(@a) -> a`. See [#1007](https://github.com/jashkenas/coffee-script/issues/1007).
+* **`@`-variables in parameter lists** can no longer be accessed using their local variable names, e.g. `(@a) -> a`. See [#1007](https://github.com/jashkenas/coffee-script/issues/1007).
 
-* assignment as right operand of higher-precedence infix operators: See [#43](https://github.com/michaelficarra/CoffeeScriptRedux/issues/43).
+* **assignment as right operand of higher-precedence infix operators:** See [#43](https://github.com/michaelficarra/CoffeeScriptRedux/issues/43).
 
-* a `try`-`finally` where the `finally` block is empty implies an empty `catch` just like `try` with no `catch` or `finally`. See [#197](https://github.com/michaelficarra/CoffeeScriptRedux/pull/197).
+* **a `try`-`finally` where the `finally` block is empty** implies an empty `catch` just like `try` with no `catch` or `finally`. See [#197](https://github.com/michaelficarra/CoffeeScriptRedux/pull/197).
