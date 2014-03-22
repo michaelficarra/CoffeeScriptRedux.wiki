@@ -15,7 +15,6 @@ don't want to guarantee when I will work on it.
 | expected completion | description                                                                                     |
 |:--------------------|:------------------------------------------------------------------------------------------------|
 | 2 days              | extract optimiser                                                                               |
-| 2 days              | stepped loops                                                                                   |
 | 3 days              | update syntastic (#56)                                                                          |
 | 1 week              | clean up horrendous auto-declaration code in compiler                                           |
 | 1 week              | refactor src/compiler.coffee                                                                    |
