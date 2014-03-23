@@ -69,7 +69,7 @@ This page is no longer maintained.
 | proto-member access                       | `a::b`                                  |   ✓  |    ✓   |     ✓   |    ✓   |
 | dynamic proto-member access               | `a::[b]`                                |   ✓  |    ✓   |     ✓   |    ✓   |
 | `@` as alias for `this`                   | `@`                                     | N/A  |    ✓   |     ✓   |        |
-| soaked function application               | `a?(b, c)`                              |   ✓  |        |         |        |
+| soaked function application               | `a?(b, c)`                              |   ✓  |    ✓   |   ✓     |    ✓   |
 | `while` loop                              | `while a then b`                        |   ✓  |    ✓   |     ✓   |        |
 | postfix flow control                      | `a if b, c until d`                     | N/A  |    ✓   |   N/A   |        |
 | inclusive ranges                          | `[a..b]`                                |   ✓  |    ✓   |     ✓   |    ✓   |
