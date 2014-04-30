@@ -9,7 +9,7 @@ The goal of this page is to build an exhaustive list of deviations (either in ac
 
 Many bugs from jashkenas/coffee-script have been fixed in this implementation. I tagged all open bugs which were fixed by this project with `fixed in redux`.
 
-Although some have since been fixed in jashkenas/coffee-script, [many are still open][openCsIssuesFixedInRedux]. At the time of this writing: 43 are still open; 64 have been closed.
+Although some have since been fixed in jashkenas/coffee-script, [many are still open][openCsIssuesFixedInRedux]. At the time of this writing: 37 are still open; 91 have been closed.
 
 A couple quick examples:
 
