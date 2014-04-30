@@ -15,7 +15,7 @@ don't want to guarantee when I will work on it.
 | expected completion | description                                                                                     |
 |:--------------------|:------------------------------------------------------------------------------------------------|
 | 2 days              | extract optimiser                                                                               |
-| 3 days              | update syntastic (#56)                                                                          |
+| 3 days              | update syntastic ([#56])                                                                          |
 | 1 week              | clean up horrendous auto-declaration code in compiler                                           |
 | 1 week              | refactor src/compiler.coffee                                                                    |
 | 1 week              | upgrade to latest PEGjs                                                                         |
@@ -24,10 +24,14 @@ don't want to guarantee when I will work on it.
 | 3 days              | binary exprs on new lines                                                                       |
 | 2 weeks             | [profile and improve performance](http://stackoverflow.com/questions/1911015/how-to-debug-node-js-applications/16512303#16512303)    |
 | 1 week              | super                                                                                           |
-| 2 weeks             | bugs (#65, #83, etc.)                                                                      |
+| 2 weeks             | bugs ([#65], [#83], etc.)                                                                      |
 | 2 days              | un-pend or delete any remaining pending tests                                                   |
 | 1 week              | more tests                                                                                      |
 | -                   | 2.0 RELEASE!                                                                                    |
+
+[#56]: https://github.com/michaelficarra/CoffeeScriptRedux/issues/56
+[#65]: https://github.com/michaelficarra/CoffeeScriptRedux/issues/65
+[#83]: https://github.com/michaelficarra/CoffeeScriptRedux/issues/83
 
 ## Post-2.0 Roadmap
 
@@ -35,9 +39,11 @@ don't want to guarantee when I will work on it.
 |:---------------------|
 | CS in parser rules   |
 | literate style       |
-| splicing (#53)       |
+| splicing ([#53])     |
 | finish up cscodegen  |
 | comment preservation |
+
+[#53]: https://github.com/michaelficarra/CoffeeScriptRedux/issues/53
 
 ## Kickstarter Roadmap
 
