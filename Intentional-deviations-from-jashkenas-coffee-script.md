@@ -29,8 +29,6 @@ _And now, on to the deviations!_
 
 * **[#208][redux208]: Semicolon operator.** Semicolons are semantic. See [the issue discussion][redux208]. They will still work at the end of most lines, but you should only use them as you would JavaScript’s sequence (comma) operator. Using semicolons as line terminators has always been highly discouraged.
 
-* **[coffee-script #1007][cs1007]: `@`-parameters.** `@`-parameters can no longer be accessed using their local variable names (e.g. `(@a) -> a`).
-
 * **[#43][redux43]: Assignment as right operand of higher-precedence infix operators.**
 
 * **[#197][redux197]: A `try`/`finally` block, where the `finally` block is empty.** This implies an empty `catch`, just like `try` with no `catch` or `finally`.
